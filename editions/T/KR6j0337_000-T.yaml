@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0337/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 金剛頂瑜伽他化自在天理趣會普賢修行念誦儀軌
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T20/T20n1122.xml
+    old_id: T20n1122
+hash: sha256:c7864fc4cb0c100978a293555265b0a1d960b2e34a798cd15078b9059d140ad9

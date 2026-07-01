@@ -1,0 +1,47 @@
+canonical_identifier: bkk:krp/KR6j0337/v1
+canonical_location: https://kanripo.org/bkk/KR6j0337/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 金剛頂瑜伽他化自在天理趣會普賢修行念誦儀軌
+  identifiers:
+    alt_id:
+    - T20n1122
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T20/T20n1122.xml
+    old_id: T20n1122
+  edition:
+    short: bkk
+editions:
+- short: 甲
+  label: 甲
+  source_xml_id: wit1
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0337_000.yaml, hash: 'sha256:c7864fc4cb0c100978a293555265b0a1d960b2e34a798cd15078b9059d140ad9'}
+  - {seq: 1, filename: KR6j0337_001.yaml, hash: 'sha256:06b31dc66d90493ed28d214fd0b51d5d7dbfe0fa31099fbe81292e623dbdb478'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6j0337_001.markers.yaml, hash: 'sha256:2e6a9be3159124ad248f255960ebe8a106af79b7ef7373709cc90278990721e8'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0337_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 4322
+  label: '金剛頂瑜伽他化自在天理趣會
+
+    普賢修行念誦儀軌'
+  type: juan
+  level: 1
+hash: sha256:6c4941f1bf16fb7f47c79aa972a9d85fc0410b4f1045b6af02c884e7f758f894
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
